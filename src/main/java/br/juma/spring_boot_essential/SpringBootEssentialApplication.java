@@ -1,0 +1,13 @@
+package br.juma.spring_boot_essential;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class SpringBootEssentialApplication {
+
+	public static void main(String[] args) {
+		SpringApplication.run(SpringBootEssentialApplication.class, args);
+	}
+
+}
